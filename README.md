@@ -31,3 +31,20 @@ same deployment, which is decision DOMAIN-02 (#248) — the cutover is scheduled
 Measurements are in `MEASUREMENTS.md`. Method: headless Chrome via CDP, `Emulation.setDeviceMetricsOverride`
 at the real viewport, `Page.captureScreenshot` with `captureBeyondViewport: false`; contrast computed from
 resolved `color` and the nearest opaque ancestor background.
+
+## 2026-12-03 — #283 display rule at 390
+
+Full-page renders of `/` from the local `fix/283-display-rule` branch at `1707b25` (base `9ea2a4c`),
+built and served locally with `next start`. They show the phone display step at 32px with
+`text-wrap: balance`. Post-fix line maps (`Range`-based, `scripts/audit-ui.mjs`): **390 → 4 lines,
+no single-word line; 1440 → 2 lines.**
+
+| File | Surface | Viewport | Theme |
+|---|---|---|---|
+| `hgc-390-light-283.png` | www home | 390×844 | light |
+| `hgc-390-dark-283.png` | www home | 390×844 | dark |
+| `hgc-1440-light-283.png` | www home | 1440×900 | light |
+| `hgc-1440-dark-283.png` | www home | 1440×900 | dark |
+
+The pre-fix baseline at 390 is `shots/2026-12-02/hgc-390.png` (40px, five lines, `WORK` orphaned).
+
