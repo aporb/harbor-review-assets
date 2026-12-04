@@ -72,3 +72,22 @@ bottom gap **0**; stage height **550**. At 1400 × 780: **655.00 : 597.50**. At 
 | `hgc-375-light-285.png` / `hgc-375-dark-285.png` | www home, full page | 375×812 | light / dark |
 | `hgc-768-light-285.png` / `hgc-768-dark-285.png` | www home, full page | 768×1024 | light / dark |
 | `hgc-1440-light-285.png` / `hgc-1440-dark-285.png` | www home, full page | 1440×900 | light / dark |
+
+## 2026-12-04 — SD6 numerals (halloran, card `t_5112f899`)
+
+Renders of the two edited lists from the local `wt/t_5112f899` branch at `245768a` (base `d9a715a`),
+production build served with `next start`. Five crops per the SD6 ruling on `t_14020014`: `/engagements`
+with the `01–06` markers deleted, `/framework` with its numeral moved onto the name's line at 390, and
+the home ladder unchanged (the only change to `sections.tsx` is a comment).
+
+Measured: `/engagements` list `765.34 → 604px` at 390 and rows unchanged at `61.5px` at 1440;
+`/framework` list `765.34 → 656.5px` at 390 with the numeral `5px` below its name's top (was `26.89px`
+above, on a row of its own); `scrollWidth − clientWidth = 0` at 375/390/1440 in both themes.
+
+| File | Surface | Viewport | Theme |
+|---|---|---|---|
+| `sd6-engagements-1440-light.png` / `sd6-engagements-1440-dark.png` | `/engagements` scopes list | 1440×900 | light / dark |
+| `sd6-engagements-390-light.png` / `sd6-engagements-390-dark.png` | `/engagements` scopes list | 390×844 | light / dark |
+| `sd6-framework-1440-light.png` / `sd6-framework-1440-dark.png` | `/framework` six steps | 1440×900 | light / dark |
+| `sd6-framework-390-light.png` / `sd6-framework-390-dark.png` | `/framework` six steps | 390×844 | light / dark |
+| `sd6-home-ladder-1440-light.png` | home `LadderBand`, unchanged | 1440×900 | light |
