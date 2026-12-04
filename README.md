@@ -48,3 +48,27 @@ no single-word line; 1440 → 2 lines.**
 
 The pre-fix baseline at 390 is `shots/2026-12-02/hgc-390.png` (40px, five lines, `WORK` orphaned).
 
+## 2026-12-03 — #285 two-column hero
+
+Renders of `/` from the local `feat/285-hero-grid` branch at `271349e` (base `9ea2a4c`, sheet
+cherry-picked as `eacfe2c`), built with `npm run build` and served with `next start`. The signed grid
+(`docs/design/ART-DIRECTION-2026-12.md` §Hero grid, PR #291) puts the eyebrow and two-line H1 above a
+row: the lead column at the 655 px measure and the approval figure in the rest of the row, bleeding to
+the viewport's right edge and sitting on the section seam at ≥1400.
+
+Production probe at 1440 × 780 with a 1425 px client width (classic scrollbar): `leadTop` = `figureTop`
+= **353.14** (< 780); tracks **655.00 : 617.50** with a **48 px** gutter; figure right gap **0**; stage
+bottom gap **0**; stage height **550**. At 1400 × 780: **655.00 : 597.50**. At 1399 the row is
+`display: block`. At 390 × 844 (390 client): eyebrow 144.00 → H1 178.89 → lead 382.89 → actions 614.06
+→ figure 739.56, figure **358 px** wide, no horizontal scroll. SPEC-24: **0 HIGH**, taste **8.0**.
+
+| File | Surface | Viewport | Theme |
+|---|---|---|---|
+| `hgc-1440-first-screen-285.png` | www home, first screen | 1440×780 | light |
+| `hgc-390-first-screen-285.png` | www home, first screen | 390×844 | light |
+| `hgc-figure-600-285.png` | the approval figure, 600 px crop | — | light |
+| `hgc-seam-1440-285.png` | the section seam under the stage | 1440 | light |
+| `hgc-approve-focus-285.png` | Approve, `:focus-visible` ring | — | light |
+| `hgc-375-light-285.png` / `hgc-375-dark-285.png` | www home, full page | 375×812 | light / dark |
+| `hgc-768-light-285.png` / `hgc-768-dark-285.png` | www home, full page | 768×1024 | light / dark |
+| `hgc-1440-light-285.png` / `hgc-1440-dark-285.png` | www home, full page | 1440×900 | light / dark |
